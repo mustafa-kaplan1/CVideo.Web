@@ -22,7 +22,6 @@ C:\Users\Dell\Desktop\CVideo .NET\layout\obj\Debug\net9.0\scopedcss\Views\Shared
 C:\Users\Dell\Desktop\CVideo .NET\layout\obj\Debug\net9.0\scopedcss\bundle\layout.styles.css
 C:\Users\Dell\Desktop\CVideo .NET\layout\obj\Debug\net9.0\scopedcss\projectbundle\layout.bundle.scp.css
 C:\Users\Dell\Desktop\CVideo .NET\layout\obj\Debug\net9.0\compressed\08e8a3n45m-61n19gt1b8.gz
-C:\Users\Dell\Desktop\CVideo .NET\layout\obj\Debug\net9.0\compressed\kdenw0bkc0-xtxxf3hu2r.gz
 C:\Users\Dell\Desktop\CVideo .NET\layout\obj\Debug\net9.0\compressed\wj9btbmvl0-bqjiyaj88i.gz
 C:\Users\Dell\Desktop\CVideo .NET\layout\obj\Debug\net9.0\compressed\optctk5ubf-c2jlpeoesf.gz
 C:\Users\Dell\Desktop\CVideo .NET\layout\obj\Debug\net9.0\compressed\gimi5jc6uk-erw9l3u2r3.gz
@@ -93,4 +92,5 @@ C:\Users\Dell\Desktop\CVideo .NET\layout\obj\Debug\net9.0\layout.genruntimeconfi
 C:\Users\Dell\Desktop\CVideo .NET\layout\obj\Debug\net9.0\ref\layout.dll
 C:\Users\Dell\Desktop\CVideo .NET\layout\obj\Debug\net9.0\compressed\4tx7i54y9k-98ub8o3ajf.gz
 C:\Users\Dell\Desktop\CVideo .NET\layout\obj\Debug\net9.0\compressed\hhjtcvfegm-98ub8o3ajf.gz
-C:\Users\Dell\Desktop\CVideo .NET\layout\obj\Debug\net9.0\compressed\gr1t2p2gfh-ugayf64c6h.gz
+C:\Users\Dell\Desktop\CVideo .NET\layout\obj\Debug\net9.0\compressed\gr1t2p2gfh-a32s08j7pm.gz
+C:\Users\Dell\Desktop\CVideo .NET\layout\obj\Debug\net9.0\compressed\kdenw0bkc0-7zsgj8sl8z.gz

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("layout")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+27232e08c852569db642ff4451c3fde7f04a26fd")]
 [assembly: System.Reflection.AssemblyProductAttribute("layout")]
 [assembly: System.Reflection.AssemblyTitleAttribute("layout")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

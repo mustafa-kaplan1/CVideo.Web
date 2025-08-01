@@ -43,6 +43,33 @@ public class HomeController : Controller
 		return View();
 	}
 
+	[HttpPost]
+	public async Task<IActionResult> UploadImages(List<IFormFile> image_files)
+	{
+		if (image_files != null && image_files.Count > 0)
+		{
+			foreach (var file in image_files)
+			{
+				if (file.Length > 0)
+				{
+					// Dosyayı kaydetme işlemi
+					var fileName = Path.GetFileName(file.FileName);
+					var filePath = Path.Combine("wwwroot/uploads", fileName);
+
+					using (var stream = new FileStream(filePath, FileMode.Create))
+					{
+						await file.CopyToAsync(stream);
+					}
+				}
+			}
+
+			return RedirectToAction("Output");
+		}
+
+		ModelState.AddModelError("", "Lütfen en az bir dosya seçin.");
+		return View();
+	}
+
 	public IActionResult UploadImages()
 	{
 		return View();
